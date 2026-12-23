@@ -102,12 +102,8 @@ the skill groups: `RESULT: PASS — the spec only reorders`.
 
 - **Specs are snapshot-bound.** If the resume changes (a bullet added or
   reworded), index-based entries can shift. Re-run `--list` and re-derive
-  the spec; substring entries are more resilient, but never reuse a spec
-  blindly across a resume change. This is not hypothetical: the base
-  resumes behind this tool were overhauled in November 2026 (summary
-  rewritten, bullets reordered at the source), and every live spec was
-  re-derived from a fresh `--list` afterward. Treat any base-resume
-  change as a spec-invalidating event.
+  the spec; substring entries are more resilient, but treat any base-resume
+  change as a spec-invalidating event rather than reusing a spec blindly.
 - **Length doesn't change.** Same bullets, same length — a two-page resume
   yields two-page variants. A one-page resume is a separate, human rewrite.
 - **Build failures should fall back, not block.** If a variant build errors,
@@ -115,7 +111,4 @@ the skill groups: `RESULT: PASS — the spec only reorders`.
 
 ---
 
-*Built by Stuart Rutty for his own job search, where variants are prepared
-per role by an agent pipeline under the rules in
-[agent-ops-playbook](https://github.com/StuartRutty/agent-ops-playbook).
-MIT licensed — see [LICENSE](LICENSE).*
+*By Stuart Rutty. MIT licensed — see [LICENSE](LICENSE).*
